@@ -1,0 +1,18 @@
+{
+  "name": "smartcompare",
+  "version": "4.0.0",
+  "description": "SmartCompare v4 - smart product comparison (Amazon, eBay, Etsy, Shopify) with NLP chatbot, PostgreSQL database. Node.js + Vercel ready.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js",
+    "test": "node tests/db.mjs && node tests/run.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
